@@ -5,6 +5,9 @@
   "prisma": {
     "schema": "backend/prisma/schema.prisma"
   },
+  "scripts": {
+    "prisma:migrate": "npx prisma migrate"
+  },
   "devDependencies": {
     "@types/jest": "^29.5.12",
     "jest": "^29.7.0",
