@@ -6,7 +6,8 @@
     "schema": "backend/prisma/schema.prisma"
   },
   "scripts": {
-    "prisma:migrate": "npx prisma migrate --create-only"
+    "prisma:migrate": "npx prisma migrate --create-only",
+    "prisma:deploy": "npx prisma migrate deploy"
   },
   "devDependencies": {
     "@types/jest": "^29.5.12",
